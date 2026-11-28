@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Beautiful World</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5efff;
+    color: #49365e;
+    text-align: center;
+}
+
+header {
+    background: #d8c3f0;
+    padding: 35px 15px;
+}
+
+h1 {
+    font-size: 38px;
+}
+
+h2 {
+    margin-top: 35px;
+}
+
+.links {
+    margin: 30px 10px;
+}
+
+.links a {
+    display: inline-block;
+    background: #a98bd4;
+    color: white;
+    text-decoration: none;
+    padding: 14px 24px;
+    margin: 8px;
+    border-radius: 25px;
+}
+
+.links a:hover {
+    background: #8060b0;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+footer {
+    background: #d8c3f0;
+    padding: 18px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My World!</h1>
+    <p>Добро пожаловать на мой сайт!</p>
+</header>
+
+<h2>Интересные разделы</h2>
+
+<div class="links">
+    <a href="about.html">Обо мне</a>
+    <a href="hobby.html">Мои увлечения</a>
+    <a href="dreams.html">Мои мечты</a>
+</div>
+
+<h2>Красивые фотографии</h2>
+
+<div class="gallery">
+    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600" alt="Закат">
+    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Горы">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Море">
+</div>
+
+<footer>
+    <p>Спасибо за визит!</p>
+</footer>
+
+</body>
+</html>
